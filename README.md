@@ -91,6 +91,7 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.msc.com)
+- [Documentation](https://developerportal.msc.com/)
 
 ## API Evangelist rating
 
